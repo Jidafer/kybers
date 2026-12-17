@@ -1,0 +1,408 @@
+.main {
+  min-height: 100vh;
+  background: #080a12;
+  color: #f3f4f8;
+  overflow: hidden;
+}
+
+.header {
+  height: 82px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #202333;
+}
+
+.logo {
+  color: #f3f4f8;
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-decoration: none;
+}
+
+.logo span, .hero h1 span, .sectionHeading h2 span, .about h2 span {
+  color: #00e5ff;
+}
+
+.nav {
+  display: flex;
+  gap: 35px;
+}
+
+.nav a {
+  color: #a4a8ba;
+  text-decoration: none;
+  font-size: 13px;
+  transition: color .2s;
+}
+
+.nav a:hover {
+  color: #00e5ff;
+}
+
+.status {
+  color: #9da4b8;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.statusDot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 9px;
+  border-radius: 50%;
+  background: #00e5a0;
+  box-shadow: 0 0 10px #00e5a0;
+}
+
+.hero {
+  min-height: 480px;
+  padding: 90px 12%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #202333;
+  background: radial-gradient(ellipse at 75% 50%, #102637 0%, #080a12 55%);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  color: #00e5ff;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.hero h1 {
+  margin: 22px 0;
+  font-size: clamp(52px, 8vw, 100px);
+  line-height: .95;
+  letter-spacing: -5px;
+  font-weight: 900;
+}
+
+.description {
+  max-width: 430px;
+  color: #a4a8ba;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.heroButton {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 23px;
+  background: #00e5ff;
+  color: #080a12;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: .2s;
+}
+
+.heroButton:hover {
+  background: #f3f4f8;
+  transform: translateY(-2px);
+}
+
+.heroDecoration {
+  position: absolute;
+  right: 12%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 300px;
+  height: 300px;
+  border: 1px solid #164052;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.circle {
+  width: 210px;
+  height: 210px;
+  border: 2px solid #00e5ff;
+  border-radius: 50%;
+  box-shadow: 0 0 35px #00e5ff33, inset 0 0 35px #00e5ff22;
+}
+
+.cross {
+  position: absolute;
+  color: #00e5ff;
+  font-size: 90px;
+  font-weight: 200;
+}
+
+.verticalText {
+  position: absolute;
+  right: -75px;
+  top: 50%;
+  color: #647083;
+  font-size: 9px;
+  letter-spacing: 3px;
+  transform: rotate(90deg);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 35px 12%;
+  border-bottom: 1px solid #202333;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-left: 1px solid #293044;
+  padding-left: 25px;
+}
+
+.statNumber {
+  color: #00e5ff;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.statLabel {
+  color: #777f94;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.teamsSection {
+  padding: 90px 8%;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.sectionHeading h2 {
+  margin: 12px 0 0;
+  font-size: clamp(32px, 5vw, 55px);
+  letter-spacing: -2px;
+}
+
+.sectionNote {
+  color: #777f94;
+  font-size: 12px;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.teamCard {
+  padding: 28px;
+  background: #101421;
+  border: 1px solid #252b3e;
+  transition: border-color .2s, transform .2s;
+}
+
+.teamCard:hover {
+  border-color: #00e5ff;
+  transform: translateY(-3px);
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.teamIndex {
+  color: #00e5ff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.gameTag {
+  color: #9da4b8;
+  background: #1b2232;
+  padding: 7px 10px;
+  font-size: 10px;
+}
+
+.teamCard h3 {
+  margin: 25px 0 5px;
+  font-size: 29px;
+}
+
+.region {
+  color: #8991a5;
+  font-size: 12px;
+}
+
+.rosterHeading {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  padding: 13px 0;
+  color: #00e5ff;
+  border-bottom: 1px solid #30364a;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.player {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #252b3e;
+}
+
+.player:last-child {
+  border-bottom: 0;
+}
+
+.player > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.player strong {
+  font-size: 14px;
+}
+
+.player > div:first-child span {
+  color: #8991a5;
+  font-size: 11px;
+}
+
+.playerMeta {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  gap: 5px;
+  color: #8991a5;
+  font-size: 10px;
+}
+
+.about {
+  padding: 75px 12%;
+  background: #101421;
+  border-top: 1px solid #252b3e;
+}
+
+.about h2 {
+  font-size: clamp(45px, 7vw, 75px);
+  line-height: 1;
+  letter-spacing: -3px;
+}
+
+.about > p:last-child {
+  max-width: 520px;
+  color: #a4a8ba;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.footer {
+  min-height: 90px;
+  padding: 25px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid #252b3e;
+}
+
+.footer > span {
+  color: #777f94;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 800px) {
+  .heroDecoration {
+    right: -130px;
+    opacity: .25;
+  }
+
+  .hero {
+    padding: 75px 8%;
+  }
+
+  .stats {
+    padding: 30px 8%;
+  }
+
+  .teamsSection {
+    padding: 65px 6%;
+  }
+
+  .sectionHeading {
+    align-items: start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .teamGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .header {
+    height: 68px;
+    padding: 0 6%;
+  }
+
+  .nav {
+    gap: 13px;
+  }
+
+  .nav a {
+    font-size: 11px;
+  }
+
+  .status {
+    display: none;
+  }
+
+  .hero h1 {
+    letter-spacing: -3px;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .stat {
+    padding-left: 15px;
+  }
+
+  .statNumber {
+    font-size: 29px;
+  }
+
+  .teamCard {
+    padding: 20px;
+  }
+
+  .player {
+    align-items: start;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: start;
+  }
+}
